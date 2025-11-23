@@ -1,0 +1,18 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Model files
+backend/model/*.pt
+
+# Outputs
+backend/uploads/*
+backend/outputs/*
+
+# Streamlit cache
+frontend/.streamlit/
+
+# OS files
+.DS_Store
+Thumbs.db
